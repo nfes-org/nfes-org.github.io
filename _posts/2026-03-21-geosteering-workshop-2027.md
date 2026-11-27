@@ -77,6 +77,15 @@ Topics include, but are not limited to:
 
 Contributions addressing other advances relevant to geosteering are equally welcome.
 
+### Student grants
+
+**Norwegian university students (MSc and PhD)** are welcome to submit their work and studies.
+NFES supports the students whose abstracts are accepted on their actual travel expenses,
+capped at **5000 NOK per student**.
+
+Workshop sponsors may offer further student grants. Any additional support will be announced
+here once it is confirmed.
+
 ### Abstract guidelines
 
 Please follow the SPWLA-style format outlined below:
