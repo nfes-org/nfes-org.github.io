@@ -158,4 +158,6 @@ TBA
 * Sergey Alyaev: main organizer, abstract submissions (Research Professor, NORCE; VP Academia, NFES) [saly@norceresearch.no](mailto:saly@norceresearch.no)
 * Nazanin Jahani: co-organizer, booking (Senior Research Scientist, NORCE) [naja@norceresearch.no](mailto:naja@norceresearch.no)
 * Jennifer Market: sponsorship and marketing packages (Chief Scientist, Well ID) [jennifer.market@wellid.no](mailto:jennifer.market@wellid.no)
+* Dler Mirza: society coordination (Advanced Petrophysicist, Aker BP; President, NFES) [president@nfes.org](mailto:president@nfes.org)
+* Irada Yusufova: social media outreach (Leading Advisor, Equinor; VP Technology and Social Media, NFES) [iy@equinor.com](mailto:iy@equinor.com)
 * Venkat Jambunathan: program (Petrophysist, Halliburton; VP Program, NFES) [vp_program@nfes.org](mailto:vp_program@nfes.org)
