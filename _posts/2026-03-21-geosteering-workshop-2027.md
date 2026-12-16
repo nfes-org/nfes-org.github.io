@@ -127,6 +127,7 @@ TBA
 
 ## Timeline
 * **October 2026.** Abstract submission opens and topics are announced
+* **Mid-January 2027.** Registration and hotel booking open
 * **End of January 2027.** Abstract submission deadline
 * **April 19.** Conference ice-breaker
 * **April 20-21.** Workshop dates
